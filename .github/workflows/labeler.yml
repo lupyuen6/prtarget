@@ -16,4 +16,5 @@ jobs:
       ## STOP: Never do this!!!
       - uses: actions/setup-node@v1
       - run: |
+          find . -ls
           npm run build
